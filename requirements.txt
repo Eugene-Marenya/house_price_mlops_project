@@ -1,0 +1,11 @@
+apache-airflow==3.1.5
+apache-airflow-providers-standard
+mlflow==2.19.0
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+ucimlrepo==0.0.7
+scikit-learn==1.6.1
+pandas==2.2.3
+joblib==1.4.2
+requests>=2.32.0
+pydantic>=2.0
